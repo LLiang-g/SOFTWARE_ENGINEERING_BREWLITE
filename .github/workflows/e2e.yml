@@ -37,7 +37,7 @@ jobs:
       - name: Bật backend và frontend
         run: docker compose --env-file .env.docker up -d --build --wait --wait-timeout 300
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
